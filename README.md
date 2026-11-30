@@ -23,4 +23,5 @@ Aplikacja mobilna na system iOS napisana w **SwiftUI**, służąca do monitorowa
 * **Interfejs:** SwiftUI
 * **Mapy i lokalizacja:** MapLibre
 * **API:** JESZCZE NIE WIADOMO
+
 Skład: Szymon Masalski, Gabriel Smyk
